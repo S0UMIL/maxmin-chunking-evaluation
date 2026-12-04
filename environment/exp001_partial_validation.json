@@ -1,0 +1,41 @@
+{
+  "experiment_id": "exp001_msmarco_xi_qwen",
+  "validation_date": "2026-12-05",
+  "validation_status": "partial; stopped before embedding and retrieval evaluation",
+  "runtime": {
+    "python": "3.13.16",
+    "pytorch": "2.11.0+cu130",
+    "sentence_transformers": "6.1.0",
+    "transformers": "5.24.0",
+    "datasets": "5.0.1",
+    "pyarrow": "23.0.1",
+    "huggingface_hub": "1.33.0",
+    "cuda_available": true,
+    "gpu": "Tesla T4"
+  },
+  "frozen_inputs_loaded": {
+    "benchmark_queries": 459,
+    "native_passages": 8973,
+    "sentences": 31792,
+    "splits": ["dev", "test"],
+    "languages": [
+      "bengali", "gujarati", "hindi", "kannada", "malayalam",
+      "marathi", "punjabi", "tamil", "telugu"
+    ]
+  },
+  "model": {
+    "repo_id": "Qwen/Qwen3-Embedding-0.6B",
+    "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+    "revision_status": "date-based candidate; not confirmed as the revision used in October 2026",
+    "device": "cuda:0",
+    "embedding_dimension": 1024,
+    "max_sequence_length": 512,
+    "load_status": "passed"
+  },
+  "fixed2_chunking": {
+    "chunk_count": 18171,
+    "status": "constructed in the Colab session; not embedded or evaluated"
+  },
+  "scores_recomputed": false,
+  "score_comparison_performed": false
+}
