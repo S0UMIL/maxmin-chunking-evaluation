@@ -6,7 +6,7 @@ Cleaned Google Colab notebooks and provenance notes for three retrieval experime
 - `exp002_clean.ipynb` — MSMARCO-XI retrieval with BGE-M3, including the random boundary-matched control.
 - `003exp_clean.ipynb` — Hindi MLDR retrieval with BGE-M3.
 
-The notebook output cells are retained as the record of the reported runs. The experiment manifests, checksum list, and environment audit are under `configs/` and in this directory.
+The notebook output cells are retained as the record of the reported runs. The experiment manifests, checksum list, and environment audit are under `config/` and in this directory.
 
 ## Reproduction status
 
